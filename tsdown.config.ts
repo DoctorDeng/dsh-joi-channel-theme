@@ -21,6 +21,10 @@
  *               ui-attachment / dsh-client-schema-form，且没有 dsh-client-store
  *               与 ui-dockkit
  *
+ * 0.2.0-rc.2 的表与 0.1.7-rc.1 同为「基座 + dsh-client-store + ui-slots +
+ * ui-primitives + ui-dockkit」，上列七项交集仍是它的子集，故名单无需改动
+ * （已对照该版 dsh-client-web 的 PLATFORM_MODULES 逐项核对）。
+ *
  * 表里多列的条目不影响产物（没 import 就没有 require）；真正要守的是
  * 「本包 import 的每个模块，两代表里都在」。目前实际只用到 react、
  * react/jsx-runtime 与 ui-primitives——三者两代都在，这也是本插件敢用一份
