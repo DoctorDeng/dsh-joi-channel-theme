@@ -130,7 +130,7 @@ Joi가 한 장의 다이컷 스티커에 나란히: 엔진과 그녀, 어느 쪽
 
 | 전제 | 이유 | 확인 |
 | --- | --- | --- |
-| **Node.js** `^22.19` 또는 `>=24` | DeepSeek Harness의 실행 기반 | `node -v` |
+| **Node.js** `^24.22.3` 또는 `>=26.13.1` | DeepSeek Harness의 실행 기반 | `node -v` |
 | **pnpm** | `dsh plugin`은 사실상 pnpm 포워더. 없으면 `pnpm not found on PATH` | `pnpm -v` |
 
 pnpm이 없다면 먼저 설치하세요(둘 중 하나):
@@ -284,7 +284,7 @@ npm 패키지는 빌드된 상태로 배포되므로 빌드 권한이 전혀 필
 | 토큰 오버레이 | 의상당 19단계 중성 램프 + 44개 의미 별칭 + 9개 구문 토큰, 명암 이중값 |
 | 캐릭터 애셋 | Joi 2×2 ×2벌 · Zhouxin 2×2 · 고래 소녀 엎드림/서있음 · 꼬마 고래 1×3 |
 | 내장 애셋 | WebP data URI 10개, 총 2.4 MB, 외부 요청 0 (CSP 친화) |
-| 호환성 | DeepSeek Harness web `0.1.0-rc.5+`（`0.1.1-rc.2` 브랜드 4계층 분리 및 `0.1.2-alpha` 모듈 테이블 호환 포함） |
+| 호환성 | DeepSeek Harness web `0.1.0-rc.5+` ~ `0.3.0-rc.2`（`0.1.1-rc.2` 브랜드 4계층 분리, `0.1.2-alpha` 모듈 테이블 호환, `0.3.0` 시작 버전 게이트 포함） |
 | 더 읽기 | [개발 문서](./docs/DEVELOPMENT.md) |
 
 <details>

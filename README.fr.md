@@ -137,7 +137,7 @@ la mignonnerie.
 
 | Prérequis | Pourquoi | Vérifier |
 | --- | --- | --- |
-| **Node.js** `^22.19` ou `>=24` | Le socle d'exécution de DeepSeek Harness | `node -v` |
+| **Node.js** `^24.22.3` ou `>=26.13.1` | Le socle d'exécution de DeepSeek Harness | `node -v` |
 | **pnpm** | `dsh plugin` n'est qu'un relais vers pnpm ; sans lui : `pnpm not found on PATH` | `pnpm -v` |
 
 Si pnpm manque, installez-le (au choix) :
@@ -302,7 +302,7 @@ Le script de régression vérifie les quatre quadrants contre la même base
 | Surcouche de jetons | par tenue : rampe neutre 19 crans + 44 alias sémantiques + 9 jetons de syntaxe, clair & sombre |
 | Ressources personnages | Joi 2×2 ×2 tenues · Zhouxin 2×2 · Whale Musume couchée/debout · mini-baleines 1×3 |
 | Ressources embarquées | 10 data URI WebP, 2,4 Mo au total, zéro requête externe (compatible CSP) |
-| Compatibilité | DeepSeek Harness web `0.1.0-rc.5+` (incl. le découpage en quatre couches de la marque en `0.1.1-rc.2` et la compatibilité de la table des modules `0.1.2-alpha`) |
+| Compatibilité | DeepSeek Harness web de `0.1.0-rc.5+` à `0.3.0-rc.2` (incl. le découpage en quatre couches de la marque en `0.1.1-rc.2`, la compatibilité de la table des modules `0.1.2-alpha` et le verrou de version au démarrage de `0.3.0`) |
 | Pour aller plus loin | [Doc de développement](./docs/DEVELOPMENT.md) |
 
 <details>

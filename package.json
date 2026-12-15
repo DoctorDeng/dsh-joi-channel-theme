@@ -1,7 +1,7 @@
 {
   "name": "dsh-joi-channel-theme",
   "version": "0.1.11",
-  "description": "轴伊 Joi 双衣装主题（Joi-Flowers / Joi-Library）for DeepSeek Harness — unofficial, non-commercial fan theme plugin（兼容 dsh 0.1.7-rc.1 与 0.2.0-rc.2：设置段走宿主 Config + 客户端 configForms，旧线保留 settingsScope；客户端平台模块名单取两代表交集）",
+  "description": "轴伊 Joi 双衣装主题（Joi-Flowers / Joi-Library）for DeepSeek Harness — unofficial, non-commercial fan theme plugin（兼容 dsh 0.1.7-rc.1 至 0.3.0-rc.2：设置段走宿主 Config + 客户端 configForms，旧线保留 settingsScope；客户端平台模块名单取两代表交集）",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -75,7 +75,7 @@
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-settings": "^0.1.0-rc.6 || ^0.1.2-alpha.2 || ^0.1.7-rc.1 || ^0.2.0-rc.2",
+    "@deepseek-ai/dsh-settings": "^0.1.0-rc.6 || ^0.1.2-alpha.2 || ^0.1.7-rc.1 || ^0.2.0-rc.2 || ^0.3.0-rc.1",
     "@deepseek-ai/schemastery": "^3.18.1-rc.1",
     "react": "^18.2.0"
   },
